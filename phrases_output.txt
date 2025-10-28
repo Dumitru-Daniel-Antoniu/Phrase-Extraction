@@ -1,0 +1,156 @@
+
+=== Table 0 ===
+EN: the mermaid sings majestically over the golden caves
+RO: sirena canta foarte maiestos deasupra pesterilor de aur
+Alignments: 8 links
+
+the mermaid ||| deasupra ||| 1
+the mermaid sings ||| deasupra ||| 1
+the mermaid sings majestically ||| deasupra ||| 1
+the mermaid sings majestically over ||| deasupra ||| 1
+the mermaid sings majestically over ||| deasupra pesterilor ||| 1
+the mermaid sings majestically over ||| deasupra pesterilor de ||| 1
+the mermaid sings majestically over ||| deasupra pesterilor de aur ||| 1
+the mermaid sings majestically over ||| pesterilor ||| 1
+the mermaid sings majestically over ||| pesterilor de ||| 1
+the mermaid sings majestically over ||| pesterilor de aur ||| 1
+the mermaid sings majestically over ||| de ||| 1
+the mermaid sings majestically over ||| de aur ||| 1
+the mermaid sings majestically over ||| aur ||| 1
+the mermaid sings majestically over the ||| deasupra ||| 1
+the mermaid sings majestically over the ||| deasupra pesterilor ||| 1
+the mermaid sings majestically over the ||| deasupra pesterilor de ||| 1
+the mermaid sings majestically over the ||| deasupra pesterilor de aur ||| 1
+the mermaid sings majestically over the ||| pesterilor ||| 1
+the mermaid sings majestically over the ||| pesterilor de ||| 1
+the mermaid sings majestically over the ||| pesterilor de aur ||| 1
+
+=== Table 1 ===
+EN: the cat assumes it will go to the beach with other cats
+RO: pisica a dedus ca va merge la mare cu alte pisici
+Alignments: 8 links
+
+the cat ||| pisica ||| 1
+the cat assumes ||| pisica ||| 1
+the cat assumes ||| pisica a ||| 1
+the cat assumes ||| pisica a dedus ||| 1
+the cat assumes ||| a ||| 1
+the cat assumes ||| a dedus ||| 1
+the cat assumes ||| dedus ||| 1
+the cat assumes it ||| pisica ||| 1
+the cat assumes it ||| pisica a ||| 1
+the cat assumes it ||| pisica a dedus ||| 1
+the cat assumes it ||| a ||| 1
+the cat assumes it ||| a dedus ||| 1
+the cat assumes it ||| dedus ||| 1
+the cat assumes it will ||| pisica ||| 1
+the cat assumes it will ||| pisica a ||| 1
+the cat assumes it will ||| pisica a dedus ||| 1
+the cat assumes it will ||| a ||| 1
+the cat assumes it will ||| a dedus ||| 1
+the cat assumes it will ||| dedus ||| 1
+the cat assumes it will go ||| pisica ||| 1
+
+=== Table 2 ===
+EN: michael assumes that he will stay in the house
+RO: mihai a dedus ca va ramane in casa
+Alignments: 5 links
+
+michael ||| mihai ||| 1
+michael assumes ||| mihai ||| 1
+michael assumes ||| mihai a ||| 1
+michael assumes ||| mihai a dedus ||| 1
+michael assumes ||| a ||| 1
+michael assumes ||| a dedus ||| 1
+michael assumes ||| dedus ||| 1
+michael assumes that ||| mihai ||| 1
+michael assumes that ||| mihai a ||| 1
+michael assumes that ||| mihai a dedus ||| 1
+michael assumes that ||| a ||| 1
+michael assumes that ||| a dedus ||| 1
+michael assumes that ||| dedus ||| 1
+michael assumes that he ||| mihai ||| 1
+michael assumes that he ||| mihai a ||| 1
+michael assumes that he ||| mihai a dedus ||| 1
+michael assumes that he ||| mihai a dedus ca ||| 1
+michael assumes that he ||| mihai a dedus ca va ||| 1
+michael assumes that he ||| mihai a dedus ca va ramane ||| 1
+michael assumes that he ||| mihai a dedus ca va ramane in ||| 1
+
+=== Table 3 ===
+EN: the mermaid sings majestically over the golden caves
+RO: sirena canta foarte maiestos deasupra pesterilor de aur
+Alignments: 6 links
+
+the ||| sirena ||| 1
+the mermaid ||| sirena ||| 1
+the mermaid ||| sirena canta ||| 1
+the mermaid ||| canta ||| 1
+the mermaid sings ||| sirena ||| 1
+the mermaid sings ||| sirena canta ||| 1
+the mermaid sings ||| canta ||| 1
+the mermaid sings majestically ||| sirena ||| 1
+the mermaid sings majestically ||| sirena canta ||| 1
+the mermaid sings majestically ||| sirena canta foarte ||| 1
+the mermaid sings majestically ||| canta ||| 1
+the mermaid sings majestically ||| canta foarte ||| 1
+the mermaid sings majestically ||| foarte ||| 1
+the mermaid sings majestically over the golden ||| sirena ||| 1
+the mermaid sings majestically over the golden ||| sirena canta ||| 1
+the mermaid sings majestically over the golden ||| sirena canta foarte ||| 1
+the mermaid sings majestically over the golden ||| sirena canta foarte maiestos ||| 1
+the mermaid sings majestically over the golden ||| sirena canta foarte maiestos deasupra ||| 1
+the mermaid sings majestically over the golden ||| canta ||| 1
+the mermaid sings majestically over the golden ||| canta foarte ||| 1
+
+=== Table 4 ===
+EN: the cat assumes it will go to the beach with other cats
+RO: pisica a dedus ca va merge la mare cu alte pisici
+Alignments: 10 links
+
+the cat ||| pisica ||| 1
+the cat assumes ||| pisica ||| 1
+the cat assumes ||| pisica a ||| 1
+the cat assumes ||| a ||| 1
+the cat assumes it ||| pisica ||| 1
+the cat assumes it ||| pisica a ||| 1
+the cat assumes it ||| pisica a dedus ||| 1
+the cat assumes it ||| a ||| 1
+the cat assumes it ||| a dedus ||| 1
+the cat assumes it ||| dedus ||| 1
+the cat assumes it will ||| pisica ||| 1
+the cat assumes it will ||| pisica a ||| 1
+the cat assumes it will ||| pisica a dedus ||| 1
+the cat assumes it will ||| pisica a dedus ca ||| 1
+the cat assumes it will ||| pisica a dedus ca va ||| 1
+the cat assumes it will ||| a ||| 1
+the cat assumes it will ||| a dedus ||| 1
+the cat assumes it will ||| a dedus ca ||| 1
+the cat assumes it will ||| a dedus ca va ||| 1
+the cat assumes it will ||| dedus ||| 1
+
+=== Table 5 ===
+EN: michael assumes that he will stay in the house
+RO: mihai a dedus ca va ramane in casa
+Alignments: 8 links
+
+michael ||| mihai ||| 1
+michael assumes ||| mihai ||| 1
+michael assumes ||| mihai a ||| 1
+michael assumes ||| a ||| 1
+michael assumes that ||| mihai ||| 1
+michael assumes that ||| mihai a ||| 1
+michael assumes that ||| mihai a dedus ||| 1
+michael assumes that ||| a ||| 1
+michael assumes that ||| a dedus ||| 1
+michael assumes that ||| dedus ||| 1
+michael assumes that he will ||| mihai ||| 1
+michael assumes that he will ||| mihai a ||| 1
+michael assumes that he will ||| mihai a dedus ||| 1
+michael assumes that he will ||| mihai a dedus ca ||| 1
+michael assumes that he will ||| mihai a dedus ca va ||| 1
+michael assumes that he will ||| mihai a dedus ca va ramane ||| 1
+michael assumes that he will ||| a ||| 1
+michael assumes that he will ||| a dedus ||| 1
+michael assumes that he will ||| a dedus ca ||| 1
+michael assumes that he will ||| a dedus ca va ||| 1
